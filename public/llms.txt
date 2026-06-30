@@ -1,0 +1,113 @@
+# L.L handmade flowers 🌷💐🌻 — Generative Engine Optimization Map
+
+> A creative handmade floral art business specializing in flowers crafted from pipe cleaners. The brand name 'ליליהיא' (Liliahia) carries a floral and feminine vibe, suggesting a delicate, artistic, and whimsical identity. The business likely appeals to craft lovers and gift seekers who appreciate unique, handmade decorative items.
+
+---
+
+## Pages
+
+### בית
+https://l-l-handmade-flowers-cca6d273.zappy5.app
+גלו את עולם פרחי האמנות ממנקי מקטרות של ליליהיא. מתנות מעוצבות ביד שלא נובלות, מושלמות ליום האהבה, ימי הולדת וכל חגיגה. לחצו להשראה צבעונית ומיוחדת.
+
+### הסיפור שלנו
+https://l-l-handmade-flowers-cca6d273.zappy5.app/brand-story
+למה פרחי מנקי מקטרות? הכירו את הסיפור הקסום של ליליהיא, מותג אמנות פרחונית שצמח מאהבה למלאכת יד עדינה. מסע של יצירה, צבע והשראה שמחכה לכם.
+
+### גלריה
+https://l-l-handmade-flowers-cca6d273.zappy5.app/gallery
+היכנסו לגלריה של פרחי אמנות ממנקי מקטרות. קומפוזיציות שופעות חיים, מתנה עבודת יד ייחודית לאירוע, שתגנוב את ההצגה. צפו, תתאהבו, שתפו.
+
+### אירועים
+https://l-l-handmade-flowers-cca6d273.zappy5.app/occasions
+פרחי מנקי מקטרות ליום האהבה, מתנת יום הולדת יצירתית וייחודית ועוד. התאימו את הזר המושלם לכל אירוע עם נגיעה אישית שלא תישכח. גלו רעיונות שיעשו לכם את החג.
+
+### צור קשר
+https://l-l-handmade-flowers-cca6d273.zappy5.app/contact
+יש לכם אירוע מיוחד? צרו קשר עם ליליהיא להזמנת פרחי אמנות ממנקי מקטרות בעיצוב אישי. מתנה עבודת יד ייחודית לאירוע שלכם מתחילה בשיחה אחת. דברו איתנו עוד היום.
+
+### Products
+https://l-l-handmade-flowers-cca6d273.zappy5.app/products
+המוצרים שלנו - L.L handmade flowers 🌷💐🌻
+
+### Cart
+https://l-l-handmade-flowers-cca6d273.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://l-l-handmade-flowers-cca6d273.zappy5.app/checkout
+תשלום
+
+### Login
+https://l-l-handmade-flowers-cca6d273.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://l-l-handmade-flowers-cca6d273.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://l-l-handmade-flowers-cca6d273.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://l-l-handmade-flowers-cca6d273.zappy5.app/product/:slug
+פרטי המוצר - L.L handmade flowers 🌷💐🌻
+
+### Category
+https://l-l-handmade-flowers-cca6d273.zappy5.app/category/:slug
+מוצרים - L.L handmade flowers 🌷💐🌻
+
+### תודה רבה
+https://l-l-handmade-flowers-cca6d273.zappy5.app/thank-you
+L.L handmade flowers 🌷💐🌻 - תודה רבה
+
+## Legal & Policy
+
+### Privacy Policy
+https://l-l-handmade-flowers-cca6d273.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://l-l-handmade-flowers-cca6d273.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://l-l-handmade-flowers-cca6d273.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About L.L handmade flowers 🌷💐🌻
+A creative handmade floral art business specializing in flowers crafted from pipe cleaners. The brand name 'ליליהיא' (Liliahia) carries a floral and feminine vibe, suggesting a delicate, artistic, and whimsical identity. The business likely appeals to craft lovers and gift seekers who appreciate unique, handmade decorative items.
+
+## Services/Products
+- פרחים עשויים ממנקי מקטרות
+
+## Target Audience
+- חובבי אמנות בעבודת יד
+- מחפשי מתנות ייחודיות
+- חובבי יצירה ו-DIY
+- צרכנים ידידותיים לסביבה
+- מחפשי מתנות לימי הולדת, אירועים, יום האהבה…
+
+## Industry
+Floral Art / Pipe Cleaner Crafts
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://l-l-handmade-flowers-cca6d273.zappy5.app/sitemap.xml
+- Robots: https://l-l-handmade-flowers-cca6d273.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://l-l-handmade-flowers-cca6d273.zappy5.app/llms-full.txt
+- Products (JSON): https://l-l-handmade-flowers-cca6d273.zappy5.app/products.json
+- Products (Google Merchant RSS): https://l-l-handmade-flowers-cca6d273.zappy5.app/product-feed.xml
