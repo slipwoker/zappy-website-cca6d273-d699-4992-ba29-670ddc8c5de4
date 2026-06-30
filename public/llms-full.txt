@@ -2,13 +2,13 @@
 
 A creative handmade floral art business specializing in flowers crafted from pipe cleaners. The brand name 'ליליהיא' (Liliahia) carries a floral and feminine vibe, suggesting a delicate, artistic, and whimsical identity. The business likely appeals to craft lovers and gift seekers who appreciate unique, handmade decorative items.
 
-Source: https://l-l-handmade-flowers-cca6d273.zappy5.app
+Source: https://example.com
 
 ---
 
 ## מתנה עבודת יד ייחודית לאירוע — L.L handmade flowers 🌷💐🌻
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app
+URL: https://example.com
 Description: גלו את עולם פרחי האמנות ממנקי מקטרות של ליליהיא. מתנות מעוצבות ביד שלא נובלות, מושלמות ליום האהבה, ימי הולדת וכל חגיגה. לחצו להשראה צבעונית ומיוחדת.
 
 מתנה עבודת יד ייחודית לאירוע — L.L handmade flowers 🌷💐🌻
@@ -510,7 +510,7 @@ Description: גלו את עולם פרחי האמנות ממנקי מקטרות 
 
 ## מאחורי הזר המופלא — L.L handmade flowers 🌷💐🌻
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/brand-story
+URL: https://example.com/brand-story
 Description: למה פרחי מנקי מקטרות? הכירו את הסיפור הקסום של ליליהיא, מותג אמנות פרחונית שצמח מאהבה למלאכת יד עדינה. מסע של יצירה, צבע והשראה שמחכה לכם.
 
 מאחורי הזר המופלא — L.L handmade flowers 🌷💐🌻
@@ -1009,7 +1009,7 @@ Description: למה פרחי מנקי מקטרות? הכירו את הסיפור
 
 ## זרי חלומות צבעוניים — L.L handmade flowers 🌷💐🌻
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/gallery
+URL: https://example.com/gallery
 Description: היכנסו לגלריה של פרחי אמנות ממנקי מקטרות. קומפוזיציות שופעות חיים, מתנה עבודת יד ייחודית לאירוע, שתגנוב את ההצגה. צפו, תתאהבו, שתפו.
 
 זרי חלומות צבעוניים — L.L handmade flowers 🌷💐🌻
@@ -1416,7 +1416,7 @@ Description: היכנסו לגלריה של פרחי אמנות ממנקי מק�
 
 ## הפרח המושלם לכל חגיגה — L.L handmade flowers 🌷💐🌻
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/occasions
+URL: https://example.com/occasions
 Description: פרחי מנקי מקטרות ליום האהבה, מתנת יום הולדת יצירתית וייחודית ועוד. התאימו את הזר המושלם לכל אירוע עם נגיעה אישית שלא תישכח. גלו רעיונות שיעשו לכם את החג.
 
 הפרח המושלם לכל חגיגה — L.L handmade flowers 🌷💐🌻
@@ -1908,7 +1908,7 @@ Description: פרחי מנקי מקטרות ליום האהבה, מתנת יום
 
 ## בואו נפריח רעיון יחד — L.L handmade flowers 🌷💐🌻
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לכם אירוע מיוחד? צרו קשר עם ליליהיא להזמנת פרחי אמנות ממנקי מקטרות בעיצוב אישי. מתנה עבודת יד ייחודית לאירוע שלכם מתחילה בשיחה אחת. דברו איתנו עוד היום.
 
 בואו נפריח רעיון יחד — L.L handmade flowers 🌷💐🌻
@@ -2315,7 +2315,7 @@ Description: יש לכם אירוע מיוחד? צרו קשר עם ליליהי�
 
 ## מוצרים
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - L.L handmade flowers 🌷💐🌻
 
 מוצרים - L.L handmade flowers 🌷💐🌻
@@ -2577,7 +2577,7 @@ Description: המוצרים שלנו - L.L handmade flowers 🌷💐🌻
 
 ## עגלת קניות
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - L.L handmade flowers 🌷💐🌻
@@ -2815,7 +2815,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - L.L handmade flowers 🌷💐🌻
@@ -3239,7 +3239,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - L.L handmade flowers 🌷💐🌻
@@ -3484,7 +3484,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - L.L handmade flowers 🌷💐🌻
@@ -3884,7 +3884,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - L.L handmade flowers 🌷💐🌻
@@ -4146,7 +4146,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - L.L handmade flowers 🌷💐🌻
@@ -4437,7 +4437,7 @@ L.L handmade flowers 🌷💐🌻 מחויבת לשביעות רצון לקוח�
 
 ## פרטי המוצר
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - L.L handmade flowers 🌷💐🌻
 
 פרטי המוצר - L.L handmade flowers 🌷💐🌻
@@ -4677,7 +4677,7 @@ Description: פרטי המוצר - L.L handmade flowers 🌷💐🌻
 
 ## מוצרים
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - L.L handmade flowers 🌷💐🌻
 
 מוצרים - L.L handmade flowers 🌷💐🌻
@@ -4941,7 +4941,7 @@ Description: מוצרים - L.L handmade flowers 🌷💐🌻
 
 ## מדיניות פרטיות
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5223,7 +5223,7 @@ L.L handmade flowers 🌷💐🌻 ("החברה", "אנו", "שלנו") מחוי�
 
 ## הצהרת נגישות
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5514,7 +5514,7 @@ L.L handmade flowers 🌷💐🌻 מחויבת להנגיש את השירותי�
 
 ## תנאי שימוש
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5824,7 +5824,7 @@ L.L handmade flowers 🌷💐🌻 מספקת Floral Art / Pipe Cleaner Crafts ד
 
 ## תודה רבה
 
-URL: https://l-l-handmade-flowers-cca6d273.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: L.L handmade flowers 🌷💐🌻 - תודה רבה
 
 תודה רבה

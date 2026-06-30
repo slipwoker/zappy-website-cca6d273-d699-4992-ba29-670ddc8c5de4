@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://l-l-handmade-flowers-cca6d273.zappy5.app
+https://example.com
 גלו את עולם פרחי האמנות ממנקי מקטרות של ליליהיא. מתנות מעוצבות ביד שלא נובלות, מושלמות ליום האהבה, ימי הולדת וכל חגיגה. לחצו להשראה צבעונית ומיוחדת.
 
 ### הסיפור שלנו
-https://l-l-handmade-flowers-cca6d273.zappy5.app/brand-story
+https://example.com/brand-story
 למה פרחי מנקי מקטרות? הכירו את הסיפור הקסום של ליליהיא, מותג אמנות פרחונית שצמח מאהבה למלאכת יד עדינה. מסע של יצירה, צבע והשראה שמחכה לכם.
 
 ### גלריה
-https://l-l-handmade-flowers-cca6d273.zappy5.app/gallery
+https://example.com/gallery
 היכנסו לגלריה של פרחי אמנות ממנקי מקטרות. קומפוזיציות שופעות חיים, מתנה עבודת יד ייחודית לאירוע, שתגנוב את ההצגה. צפו, תתאהבו, שתפו.
 
 ### אירועים
-https://l-l-handmade-flowers-cca6d273.zappy5.app/occasions
+https://example.com/occasions
 פרחי מנקי מקטרות ליום האהבה, מתנת יום הולדת יצירתית וייחודית ועוד. התאימו את הזר המושלם לכל אירוע עם נגיעה אישית שלא תישכח. גלו רעיונות שיעשו לכם את החג.
 
 ### צור קשר
-https://l-l-handmade-flowers-cca6d273.zappy5.app/contact
+https://example.com/contact
 יש לכם אירוע מיוחד? צרו קשר עם ליליהיא להזמנת פרחי אמנות ממנקי מקטרות בעיצוב אישי. מתנה עבודת יד ייחודית לאירוע שלכם מתחילה בשיחה אחת. דברו איתנו עוד היום.
 
 ### Products
-https://l-l-handmade-flowers-cca6d273.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - L.L handmade flowers 🌷💐🌻
 
 ### Cart
-https://l-l-handmade-flowers-cca6d273.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://l-l-handmade-flowers-cca6d273.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://l-l-handmade-flowers-cca6d273.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://l-l-handmade-flowers-cca6d273.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://l-l-handmade-flowers-cca6d273.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://l-l-handmade-flowers-cca6d273.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - L.L handmade flowers 🌷💐🌻
 
 ### Category
-https://l-l-handmade-flowers-cca6d273.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - L.L handmade flowers 🌷💐🌻
 
 ### תודה רבה
-https://l-l-handmade-flowers-cca6d273.zappy5.app/thank-you
+https://example.com/thank-you
 L.L handmade flowers 🌷💐🌻 - תודה רבה
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://l-l-handmade-flowers-cca6d273.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://l-l-handmade-flowers-cca6d273.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://l-l-handmade-flowers-cca6d273.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -106,8 +106,8 @@ Floral Art / Pipe Cleaner Crafts
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://l-l-handmade-flowers-cca6d273.zappy5.app/sitemap.xml
-- Robots: https://l-l-handmade-flowers-cca6d273.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://l-l-handmade-flowers-cca6d273.zappy5.app/llms-full.txt
-- Products (JSON): https://l-l-handmade-flowers-cca6d273.zappy5.app/products.json
-- Products (Google Merchant RSS): https://l-l-handmade-flowers-cca6d273.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
